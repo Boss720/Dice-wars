@@ -1,0 +1,6 @@
+{
+  "name": "Orbital Pips",
+  "description": "Original sci-fi action-puzzle game where maintenance robots roll oversized six-sided dice across an orbital cargo deck in solo, puzzle, versus NPC, and real-time online multiplayer modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
